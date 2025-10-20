@@ -173,8 +173,6 @@ const query = `SELECT * FROM users WHERE id = ${userId}`;
 
 **Code Review Checklist:**
 - [ ] No unused imports or variables
-<img width="624" height="252" alt="Picture1" src="https://github.com/user-attachments/assets/04da63bb-0db4-4402-a76e-9e3c427d7012" />
-
 - [ ] No commented-out code
 - [ ] Consistent formatting
 - [ ] Clear naming conventions followed
