@@ -61,8 +61,8 @@
 
 Action | Allocated Team Member(s) | Deadline
 -- | -- | --
-Research Coding Standards | KS, DA | 24/10/2025
-Documentation Tool | NS, TN, SH | 24/10/2025
+Research Coding Standards | KS, DA | 19/10/2025
+Documentation Tool | NS, TN, SH | 19/10/2025
 
 </body></html><!--EndFragment-->
 </body>
