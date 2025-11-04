@@ -25,5 +25,5 @@
 
 | Action | Allocated Team Member(s) | Deadline |
 |--------|--------------------------|----------|
-| Database, Database model | KS | 3 November 2025 |
-| UI Design | NS, SH | 3 November 2025 |
+| Database, Database model | KS | 4 November 2025 |
+| UI Design | NS, SH | 4 November 2025 |
