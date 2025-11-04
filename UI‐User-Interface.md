@@ -5,24 +5,24 @@ Complete UI documentation for the Bus Ticket Management System with screenshots 
 ---
 
 ## Table of Contents
-- [[Authentication](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#authentication)](#authentication)
-  - [[Login Page](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#login-page)](#login-page)
-  - [[Sign Up Page](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#sign-up-page)](#sign-up-page)
-- [[User Interface](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#user-interface)](#user-interface)
-  - [[Home Page](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#home-page)](#home-page)
-  - [[Ticket Booking](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#ticket-booking)](#ticket-booking)
-  - [[Booking History](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#booking-history)](#booking-history)
-  - [[Subscription Plans](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#subscription-plans)](#subscription-plans)
-  - [[Bus Tracking](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#bus-tracking)](#bus-tracking)
-  - [[Chatbot](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#chatbot)](#chatbot)
-  - [[Issue Reporting](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#issue-reporting)](#issue-reporting)
-- [[Admin Dashboard](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#admin-dashboard)](#admin-dashboard)
-  - [[Admin Overview](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#admin-overview)](#admin-overview)
-  - [[Add Bus](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#add-bus)](#add-bus)
-  - [[Manage Drivers](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#manage-drivers)](#manage-drivers)
-  - [[Add Route](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#add-route)](#add-route)
-  - [[Issue Resolving](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#issue-resolving)](#issue-resolving)
-- [[Driver/Conductor Dashboard](https://claude.ai/chat/61d84ff3-3753-440e-a026-99ca9a1662dd#driverconductor-dashboard)](#driverconductor-dashboard)
+- [Authentication]
+  - [Login Page]
+  - [Sign Up Page]
+- [User Interface]
+  - [Home Page]
+  - [Ticket Booking]
+  - [Booking History]
+  - [Subscription Plans]
+  - [Bus Tracking]
+  - [Chatbot]
+  - [Issue Reporting]
+- [Admin Dashboard]
+  - [Admin Overview]
+  - [Add Bus]
+  - [Manage Drivers]
+  - [Add Route]
+  - [Issue Resolving]
+- [Driver/Conductor Dashboard]
 
 ---
 
