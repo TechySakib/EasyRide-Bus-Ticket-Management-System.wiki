@@ -187,6 +187,8 @@ Select route and date → Choose bus → Select seats → Enter passenger detail
 
 ### Chatbot
 **Purpose:** AI-powered customer support assistant
+
+
 <img width="379" height="495" alt="chatbot" src="https://github.com/user-attachments/assets/6a35aada-53f2-4255-a975-68f934839cb4" />
 
 
@@ -269,9 +271,8 @@ Select route and date → Choose bus → Select seats → Enter passenger detail
 
 ### Add Bus
 **Purpose:** Add new buses to the system
+
 <img width="512" height="414" alt="admin-add bus" src="https://github.com/user-attachments/assets/0ef6caba-a155-4b7b-977d-c6c9e129839d" />
-
-
 
 **Key Features:**
 - Bus registration form:
@@ -313,6 +314,7 @@ Select route and date → Choose bus → Select seats → Enter passenger detail
 
 ### Add Route
 **Purpose:** Create and manage bus routes
+
 <img width="513" height="346" alt="admin-add route" src="https://github.com/user-attachments/assets/f9b263f4-37e3-4051-8f96-ef5f4fe545ca" />
 
 
