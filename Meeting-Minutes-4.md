@@ -9,7 +9,7 @@
 * Dewan Anisa Nahian - 2221826042 (DA)
 * Shakirin Hoque Himi - 2211573042 (SH)
 
-**Start Time:** 10:30 PM | **End Time:** 11:25 PM
+**Start Time:** 10:10 PM | **End Time:** 10:45 PM
 
 ---
 
